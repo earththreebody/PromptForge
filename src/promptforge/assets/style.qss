@@ -1,0 +1,157 @@
+/* VSCode-like Dark Theme */
+
+QMainWindow, QWidget {
+    background-color: #1E1E1E;
+    color: #CCCCCC;
+    font-family: "JetBrains Mono", "Consolas", "Segoe UI", "Arial";
+    font-size: 13px;
+}
+
+/* Splitter */
+QSplitter::handle {
+    background-color: #2D2D2D;
+    border-top: 1px solid #0E639C;
+    border-bottom: 1px solid #0E639C;
+}
+
+/* Lists and Trees (Sidebar, PromptList) */
+QListWidget, QTreeWidget, QListView {
+    background-color: #252526;
+    border: none;
+    outline: none;
+}
+
+QListWidget::item, QTreeWidget::item {
+    padding: 4px;
+}
+
+QListWidget::item:selected, QTreeWidget::item:selected {
+    background-color: #37373D;
+    color: #FFFFFF;
+    border-left: 2px solid #0E639C;
+}
+
+QListWidget::item:hover, QTreeWidget::item:hover {
+    background-color: #2A2D2E;
+}
+
+QListWidget::dropIndicator, QTreeWidget::dropIndicator {
+    background-color: transparent;
+    border: none;
+    height: 3px;
+}
+
+QListWidget::dropIndicator:enabled, QTreeWidget::dropIndicator:enabled {
+    background-color: rgba(79, 195, 247, 0.9);
+}
+
+/* Inputs */
+QLineEdit, QPlainTextEdit, QTextEdit {
+    background-color: #3C3C3C;
+    color: #CCCCCC;
+    border: 1px solid #3C3C3C;
+    padding: 4px;
+    selection-background-color: #264F78;
+}
+
+QLineEdit:focus, QPlainTextEdit:focus {
+    border: 1px solid #0E639C;
+}
+
+/* Buttons */
+QPushButton {
+    background-color: #0E639C;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 2px;
+}
+
+QPushButton:hover {
+    background-color: #1177BB;
+}
+
+QPushButton:pressed {
+    background-color: #094771;
+}
+
+/* Secondary Button (Gray) */
+QPushButton#SecondaryButton {
+    background-color: #3C3C3C;
+    color: #CCCCCC;
+}
+QPushButton#SecondaryButton:hover {
+    background-color: #4C4C4C;
+}
+
+/* Prompt Card */
+#PromptCard {
+    background-color: #2D2D2D;
+    border: 1px solid #3C3C3C;
+    border-radius: 4px;
+    padding: 10px;
+}
+
+#PromptCard:hover {
+    border: 1px solid #4FC3F7;
+}
+
+#PromptCard:focus {
+    background-color: #373737;
+}
+
+/* Variable Label */
+QLabel#VariableLabel {
+    color: #569CD6;
+    font-weight: bold;
+}
+
+/* Editor Title */
+QLineEdit#EditorTitle {
+    font-size: 16px;
+    font-weight: bold;
+    background-color: transparent;
+    border: none;
+    color: #FFFFFF;
+    padding: 4px 0;
+}
+
+/* Variable Panel */
+#VariablePanel {
+    background-color: #252526;
+    border: 1px solid #3C3C3C;
+    border-radius: 4px;
+    padding: 10px;
+}
+
+/* Header Panels */
+#Header {
+    background-color: #252526;
+    border-bottom: 1px solid #3C3C3C;
+}
+
+/* Labels */
+QLabel {
+    color: #CCCCCC;
+}
+QLabel#TitleLabel {
+    font-size: 16px;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+/* Scrollbars */
+QScrollBar:vertical {
+    border: none;
+    background: #1E1E1E;
+    width: 10px;
+    margin: 0px;
+}
+QScrollBar::handle:vertical {
+    background: #424242;
+    min-height: 20px;
+    border-radius: 5px;
+}
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}
